@@ -1,0 +1,132 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f8f8f8;
+}
+
+/* Navbar */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 70px;
+    background:#ffffff;
+    box-shadow:0 3px 15px rgba(0,0,0,0.08);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+/* Logo */
+
+.logo img{
+    height:55px;
+    cursor:pointer;
+}
+
+/* Search Bar */
+
+.search-bar{
+    display:flex;
+    align-items:center;
+    width:35%;
+    background:#f1f1f1;
+    border-radius:30px;
+    overflow:hidden;
+}
+
+.search-bar input{
+    width:100%;
+    padding:12px 18px;
+    border:none;
+    outline:none;
+    background:transparent;
+    font-size:15px;
+}
+
+.search-bar button{
+    padding:12px 20px;
+    border:none;
+    background:#000;
+    color:white;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+}
+
+.search-bar button:hover{
+    background:#ff4d6d;
+}
+
+/* Navigation Links */
+
+.nav-links{
+    display:flex;
+    gap:35px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+    font-size:16px;
+    position:relative;
+    transition:.3s;
+}
+
+.nav-links a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:0;
+    height:2px;
+    background:#ff4d6d;
+    transition:.3s;
+}
+
+.nav-links a:hover::after{
+    width:100%;
+}
+
+.nav-links a:hover{
+    color:#ff4d6d;
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+    .navbar{
+        flex-direction:column;
+        gap:20px;
+        padding:20px;
+    }
+
+    .search-bar{
+        width:100%;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:20px;
+    }
+
+}
+header {
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    justify-content: space-evenly;
+}
